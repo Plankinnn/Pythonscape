@@ -1,0 +1,28 @@
+{
+    "name": "Adventurer",
+    "inventory": {
+        "log": 8,
+        "bronze_pickaxe": 1,
+        "bronze_axe": 1,
+        "coins": 4,
+        "iron_axe": 1,
+        "oak_log": 1
+    },
+    "bank": {
+        "log": 21,
+        "copper_ore": 1
+    },
+    "skills": {
+        "woodcutting": {
+            "xp": 1125.0
+        },
+        "mining": {
+            "xp": 17.5,
+            "level": 1
+        },
+        "fishing": {
+            "xp": 0,
+            "level": 1
+        }
+    }
+}
